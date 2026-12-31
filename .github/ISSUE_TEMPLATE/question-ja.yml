@@ -1,0 +1,19 @@
+name: 日本語 · 質問する
+description: SkyAtlas Map の使い方について質問できます。
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **投稿内容は一般公開されます。** メールアドレスの記入は不要です。個人情報や正確な座標は記載せず、個人を特定できるスクリーンショットも添付しないでください。
+  - type: textarea
+    id: question
+    attributes:
+      label: 何について知りたいですか？
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足情報（任意）
+      description: これまでに試したことがあれば教えてください。

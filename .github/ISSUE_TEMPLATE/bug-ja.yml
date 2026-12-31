@@ -1,0 +1,37 @@
+name: 日本語 · 不具合を報告する
+description: SkyAtlas Map で起きた問題をお知らせください。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **投稿内容は一般公開されます。** メールアドレスの記入は不要です。個人情報や正確な座標は記載せず、個人を特定できるスクリーンショットも添付しないでください。
+  - type: textarea
+    id: observed
+    attributes:
+      label: 何が起きましたか？
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: どのような動作を期待していましたか？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: どのような手順で問題を再現できますか？
+      description: 操作した順に手順を記入してください。はっきりしない場合は、覚えている範囲で構いません。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 端末とブラウザ（任意）
+      description: 例：Android スマートフォンと Chrome
+  - type: input
+    id: mode
+    attributes:
+      label: SkyAtlas Map をどのように開きましたか？（任意）
+      description: ブラウザのタブで開きましたか？ それともインストールしたアプリとして開きましたか？

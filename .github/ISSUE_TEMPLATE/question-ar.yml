@@ -1,0 +1,19 @@
+name: العربية · طرح سؤال
+description: احصل على مساعدة في استخدام SkyAtlas Map.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **هذا المنشور متاح للجميع.** لا حاجة إلى ذكر عنوان بريدك الإلكتروني. تجنّب مشاركة التفاصيل الخاصة والإحداثيات الدقيقة ولقطات الشاشة التي قد تكشف هوية أي شخص.
+  - type: textarea
+    id: question
+    attributes:
+      label: ما الذي تودّ معرفته؟
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: تفاصيل إضافية (اختياري)
+      description: ما الذي جرّبته حتى الآن؟

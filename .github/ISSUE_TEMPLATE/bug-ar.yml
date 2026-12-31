@@ -1,0 +1,37 @@
+name: العربية · الإبلاغ عن خلل
+description: أخبرنا بالمشكلة التي واجهتها في SkyAtlas Map.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **هذا المنشور متاح للجميع.** لا حاجة إلى ذكر عنوان بريدك الإلكتروني. تجنّب مشاركة التفاصيل الخاصة والإحداثيات الدقيقة ولقطات الشاشة التي قد تكشف هوية أي شخص.
+  - type: textarea
+    id: observed
+    attributes:
+      label: ماذا حدث؟
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: ماذا توقّعت أن يحدث؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: كيف يمكننا إعادة إظهار المشكلة؟
+      description: اذكر الخطوات التي اتّبعتها. إذا لم تكن متأكدًا منها، فاكتب ما تتذكّره.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: الجهاز والمتصفّح (اختياري)
+      description: مثلًا، هاتف أندرويد ومتصفّح Chrome.
+  - type: input
+    id: mode
+    attributes:
+      label: كيف فتحت SkyAtlas Map؟ (اختياري)
+      description: هل فتحته في علامة تبويب بالمتصفّح أم كتطبيق مثبّت؟

@@ -1,0 +1,37 @@
+name: 简体中文 · 报告故障
+description: 请告诉我们你在使用 SkyAtlas Map 时遇到了什么问题。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **你提交的内容将对所有人公开。** 无需提供电子邮箱地址。请勿提供私人信息、精确坐标或可能暴露任何人身份的截图。
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望看到什么结果？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样才能重现这个问题？
+      description: 请按顺序列出操作步骤。如果不太确定，写下你还记得的操作即可。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 设备和浏览器（选填）
+      description: 例如，Android 手机和 Chrome 浏览器。
+  - type: input
+    id: mode
+    attributes:
+      label: 你是怎样打开 SkyAtlas Map 的？（选填）
+      description: 是在浏览器标签页中打开，还是作为已安装的应用打开？
