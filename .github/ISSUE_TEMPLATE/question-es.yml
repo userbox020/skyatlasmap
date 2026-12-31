@@ -1,0 +1,19 @@
+name: Español · Hacer una pregunta
+description: Pide ayuda para usar SkyAtlas Map.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Cualquiera puede leer este mensaje.** No hace falta indicar tu correo electrónico. No compartas datos privados, coordenadas exactas ni capturas de pantalla que permitan identificar a alguien.
+  - type: textarea
+    id: question
+    attributes:
+      label: ¿Qué te gustaría saber?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Más detalles (opcional)
+      description: ¿Qué has probado hasta ahora?

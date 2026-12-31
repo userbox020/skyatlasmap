@@ -1,0 +1,37 @@
+name: Português (Brasil) · Relatar um erro
+description: Conte o que deu errado no SkyAtlas Map.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Qualquer pessoa pode ler esta mensagem.** Não é preciso informar seu e-mail. Não compartilhe dados privados, coordenadas exatas nem capturas de tela que possam identificar alguém.
+  - type: textarea
+    id: observed
+    attributes:
+      label: O que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: O que você esperava que acontecesse?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como podemos reproduzir o problema?
+      description: Descreva os passos que seguiu, mesmo que não se lembre de todos.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Dispositivo e navegador (opcional)
+      description: Por exemplo, celular Android com Chrome.
+  - type: input
+    id: mode
+    attributes:
+      label: Como você abriu o SkyAtlas Map? (opcional)
+      description: Em uma aba do navegador ou pelo aplicativo instalado?

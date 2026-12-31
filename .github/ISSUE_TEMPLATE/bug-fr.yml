@@ -1,0 +1,37 @@
+name: Français · Signaler un bug
+description: Dites-nous ce qui n’a pas fonctionné dans SkyAtlas Map.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Ce message est public.** Aucune adresse e-mail n’est nécessaire. Ne partagez ni informations privées, ni coordonnées GPS précises, ni captures d’écran permettant d’identifier quelqu’un.
+  - type: textarea
+    id: observed
+    attributes:
+      label: Que s’est-il passé ?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: À quoi vous attendiez-vous ?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment reproduire le problème ?
+      description: Décrivez les étapes suivies, même si vous ne vous souvenez pas de tout.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Appareil et navigateur (facultatif)
+      description: Par exemple, un téléphone Android avec Chrome.
+  - type: input
+    id: mode
+    attributes:
+      label: Comment avez-vous ouvert SkyAtlas Map ? (facultatif)
+      description: Dans un onglet du navigateur ou via l’application installée ?

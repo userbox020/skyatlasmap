@@ -1,0 +1,19 @@
+name: English · Ask a question
+description: Get help using SkyAtlas Map.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This post is public.** No email address is needed. Avoid private details, precise coordinates and screenshots that could identify anyone.
+  - type: textarea
+    id: question
+    attributes:
+      label: What would you like to learn?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: More details (optional)
+      description: What have you tried so far?

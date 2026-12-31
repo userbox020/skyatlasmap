@@ -1,0 +1,37 @@
+name: English · Report a bug
+description: Tell us what went wrong in SkyAtlas Map.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This post is public.** No email address is needed. Avoid private details, precise coordinates and screenshots that could identify anyone.
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: List your steps. If you're not sure, tell us what you remember.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser (optional)
+      description: For example, Android phone and Chrome.
+  - type: input
+    id: mode
+    attributes:
+      label: How did you open SkyAtlas Map? (optional)
+      description: In a browser tab or as an installed app?

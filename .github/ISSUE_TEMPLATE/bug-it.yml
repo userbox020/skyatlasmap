@@ -1,0 +1,37 @@
+name: Italiano · Segnala un errore
+description: Raccontaci cosa non ha funzionato in SkyAtlas Map.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Questo messaggio è pubblico.** Non serve indicare il tuo indirizzo email. Non condividere dati privati, coordinate precise o screenshot che possano identificare qualcuno.
+  - type: textarea
+    id: observed
+    attributes:
+      label: Cosa è successo?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Cosa ti aspettavi che succedesse?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Come possiamo riprodurre il problema?
+      description: Descrivi i passaggi che hai seguito, anche se non li ricordi tutti.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Dispositivo e browser (facoltativi)
+      description: Ad esempio, uno smartphone Android con Chrome.
+  - type: input
+    id: mode
+    attributes:
+      label: Come hai aperto SkyAtlas Map? (facoltativo)
+      description: In una scheda del browser o come app installata?
