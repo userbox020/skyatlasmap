@@ -19,6 +19,10 @@ Você pode continuar no navegador ou tocar em **Instalar app** na página inicia
 
 No celular, o símbolo **≈** indica a cidade cadastrada mais próxima, em um raio de 30 km da localização detectada automaticamente. O mapa usa a posição medida, não o centro da cidade.
 
+O mapa usa a altitude informada pelo celular quando disponível. Essa medida aproximada em relação ao elipsoide WGS84 pode diferir da altitude em relação ao nível médio do mar. Sem esse dado, o mapa usa 0 m, mesmo quando aparece **≈**. Se você escolher uma cidade, o mapa usa a altitude aproximada do GeoNames ou uma estimativa do modelo digital de elevação (DEM), conforme os dados disponíveis.
+
+Toque de novo no nome do local para inserir ou corrigir a altitude em metros. Você pode usar valores negativos ou deixar o campo em branco para indicar 0 m. Depois, aplique as alterações ao mapa.
+
 ## 2. Encontre um objeto e acompanhe sua posição
 
 Arraste o mapa para explorar no modo manual. Toque em **Bússola** para retomar o rastreamento. No teclado, use as setas e mantenha **Shift** pressionado para fazer movimentos menores. Ajuste o zoom com o gesto de pinça, a rolagem ou os botões **+ / −**. Para restaurar o zoom, toque no valor exibido ou pressione **0**.
@@ -46,7 +50,9 @@ A **ascensão reta (AR)** e a **declinação** são como a longitude e a latitud
 
 As posições das estrelas, das linhas das constelações e dos objetos do céu profundo são dadas em graus no sistema de referência **J2000**. O Astronomy Engine converte essas direções para o local e o horário da observação. O cálculo leva em conta a rotação da Terra e os movimentos lentos de seu eixo (precessão e nutação). O mapa não projeta o movimento de cada estrela pelo espaço, o que limita a precisão em intervalos de séculos.
 
-O mapa considera que você está ao nível do mar. A **altura** é de 0° no horizonte geométrico e de 90° no ponto diretamente acima da sua cabeça. O **azimute** aumenta a partir do norte verdadeiro em direção ao leste: leste a 90°, sul a 180° e oeste a 270°.
+O mapa usa a altitude do local em metros para calcular as posições a partir do seu ponto de observação. Não leva em conta o relevo nem os prédios que bloqueiam a visão do horizonte.
+
+A **altura** de um astro é um ângulo: 0° no horizonte geométrico e 90° no ponto diretamente acima da sua cabeça. O **azimute** aumenta a partir do norte verdadeiro em direção ao leste: leste a 90°, sul a 180° e oeste a 270°.
 
 **Exemplo de cálculo:** Imagine que você esteja a 40° de latitude norte e que, na data da observação, uma estrela tenha AR de 6 h e declinação de +10°. Quando a hora sideral local (a AR que passa pelo seu meridiano) chega a 6 h, o ângulo horário da estrela é 6 h − 6 h = 0. Nessa passagem superior pelo meridiano, a estrela está exatamente ao sul, com azimute de **180°** e altura de **90° − |40° − 10°| = 60°**.
 

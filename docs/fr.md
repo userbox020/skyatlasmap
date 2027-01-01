@@ -19,6 +19,10 @@ Vous pouvez continuer dans le navigateur ou appuyer sur **Installer l’applicat
 
 Sur téléphone, le symbole **≈** indique la ville répertoriée la plus proche dans un rayon de 30 km autour de votre position détectée automatiquement. La carte utilise votre position mesurée, et non le centre-ville.
 
+La carte utilise l’altitude fournie par votre téléphone si elle est disponible. Cette mesure approximative par rapport à l’ellipsoïde WGS84 peut différer de l’altitude au-dessus du niveau moyen de la mer. À défaut, la carte utilise 0 m, même si **≈** s’affiche. Si vous choisissez une ville, la carte utilise l’altitude approximative indiquée par GeoNames ou une estimation issue d’un modèle numérique de terrain (DEM), selon les données disponibles.
+
+Appuyez de nouveau sur le nom du lieu pour saisir ou corriger l’altitude en mètres. Vous pouvez entrer une valeur négative ou laisser le champ vide pour 0 m. Appliquez ensuite les modifications à la carte.
+
 ## 2. Trouver et suivre un objet
 
 Faites glisser la carte pour l’explorer manuellement. Appuyez sur **Boussole** pour reprendre le suivi. Au clavier, utilisez les flèches et maintenez **Maj** pour des déplacements plus fins. Pour zoomer ou dézoomer, pincez ou écartez deux doigts, utilisez la molette ou les boutons **+ / −**. Appuyez sur la valeur du zoom ou sur la touche **0** pour le réinitialiser.
@@ -46,7 +50,9 @@ L’**ascension droite (AD)** et la **déclinaison** sont les équivalents céle
 
 Les coordonnées des étoiles, des tracés des constellations et des objets du ciel profond sont exprimées en degrés dans le repère **J2000**. Astronomy Engine convertit ces directions pour votre lieu et votre heure d’observation en tenant compte de la rotation de la Terre ainsi que du lent déplacement et des oscillations de son axe (précession et nutation). La carte n’extrapole pas le mouvement propre de chaque étoile dans l’espace, ce qui limite sa précision sur plusieurs siècles.
 
-La carte suppose que vous observez au niveau de la mer. La **hauteur** vaut 0° à l’horizon géométrique et 90° au zénith, juste au-dessus de votre tête. L’**azimut** augmente vers l’est à partir du nord géographique : 90° à l’est, 180° au sud et 270° à l’ouest.
+La carte utilise l’altitude du lieu en mètres pour calculer les positions depuis votre point d’observation. Elle ne tient pas compte du relief ni des bâtiments qui masquent l’horizon.
+
+La **hauteur** d’un astre est un angle : 0° à l’horizon géométrique et 90° au zénith, juste au-dessus de votre tête. L’**azimut** augmente vers l’est à partir du nord géographique : 90° à l’est, 180° au sud et 270° à l’ouest.
 
 **Exemple de calcul :** à 40° de latitude nord, supposons qu’à la date d’observation, une étoile ait une ascension droite de 6 h et une déclinaison de +10°. Lorsque le temps sidéral local (l’ascension droite qui passe à votre méridien) atteint 6 h, l’angle horaire de l’étoile vaut 6 h − 6 h = 0. Lors de ce passage supérieur au méridien, elle se trouve plein sud, à un azimut de **180°** et à une hauteur de **90° − |40° − 10°| = 60°**.
 

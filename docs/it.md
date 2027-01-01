@@ -19,6 +19,10 @@ Puoi continuare a usare il browser oppure toccare **Installa l’app** nella pag
 
 Sul telefono, il simbolo **≈** indica la città più vicina tra quelle in elenco nel raggio di 30 km dalla posizione rilevata automaticamente. La mappa usa la posizione rilevata, non il centro della città.
 
+La mappa usa la quota fornita dal telefono, se disponibile. È una misura approssimativa rispetto all’ellissoide WGS84 e può differire dalla quota sul livello medio del mare. In assenza di questo dato, la mappa usa 0 m, anche se compare **≈**. Se scegli una città, la mappa usa la quota approssimativa indicata da GeoNames o una stima ricavata da un modello digitale di elevazione (DEM), in base ai dati disponibili.
+
+Tocca di nuovo il nome del luogo per inserire o correggere la quota in metri. Puoi usare valori negativi o lasciare il campo vuoto per indicare 0 m. Poi applica le modifiche alla mappa.
+
 ## 2. Trova un oggetto e seguilo nel cielo
 
 Trascina la mappa per esplorarla a mano e tocca **Bussola** per riprendere il tracciamento. Sulla tastiera usa le frecce e tieni premuto **Maiusc** per spostarti a piccoli passi. Per regolare lo zoom, avvicina o allontana due dita sullo schermo, usa la rotellina del mouse oppure i tasti **+ / −**. Tocca il valore dello zoom o premi **0** per ripristinarlo.
@@ -46,7 +50,9 @@ L’**ascensione retta (RA)** e la **declinazione** sono l’equivalente celeste
 
 Per le stelle, le linee delle costellazioni e gli oggetti del profondo cielo, la mappa usa coordinate in gradi nel sistema di riferimento **J2000**. Astronomy Engine trasforma queste coordinate in direzioni per il luogo e l’ora di osservazione, tenendo conto della rotazione terrestre e dei lenti cambiamenti di orientamento e delle oscillazioni dell’asse terrestre (precessione e nutazione). La mappa non calcola come si spostano nello spazio le singole stelle nel corso del tempo, perciò la precisione è limitata su intervalli di secoli.
 
-La mappa considera l’osservatore al livello del mare. L’**altezza** è di 0° sull’orizzonte geometrico e di 90° allo zenit, il punto esattamente sopra la tua testa. L’**azimut** si misura dal nord geografico e aumenta verso est: est 90°, sud 180°, ovest 270°.
+La mappa usa la quota del luogo in metri per calcolare le posizioni dal tuo punto di osservazione. Non tiene conto dei rilievi e degli edifici che nascondono l’orizzonte.
+
+L’**altezza** di un astro è un angolo: 0° sull’orizzonte geometrico e 90° allo zenit, il punto esattamente sopra la tua testa. L’**azimut** si misura dal nord geografico e aumenta verso est: est 90°, sud 180°, ovest 270°.
 
 **Esempio di calcolo:** Immagina di osservare il cielo a 40° di latitudine nord. Supponiamo che, per la data scelta, una stella abbia ascensione retta 6 h e declinazione +10°. Quando il tempo siderale locale (l’ascensione retta che in quel momento transita sul tuo meridiano) raggiunge le 6 h, l’angolo orario della stella è 6 h − 6 h = 0. In questo passaggio al meridiano, detto culminazione superiore, la stella si trova esattamente a sud, con azimut **180°** e altezza **90° − |40° − 10°| = 60°**.
 

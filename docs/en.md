@@ -19,6 +19,10 @@ You can keep using the browser or tap **Install app** on the home page. If your 
 
 On phones, **≈** marks the nearest listed city within 30 km of your automatic location. The map uses your measured position, not the city center.
 
+The map uses your phone’s elevation reading when available. This approximate height relative to the WGS84 ellipsoid can differ from height above mean sea level. Without a reading, the map uses 0 m, even when **≈** appears. If you select a city yourself, the map uses its approximate GeoNames elevation or a terrain estimate (DEM) when available.
+
+Tap the place name again to enter or correct the elevation in meters. You can enter a negative value or leave the field blank for 0 m. Then apply your changes to the map.
+
 ## 2. Find an object and follow it
 
 Drag to explore manually; tap **Compass** to resume tracking. On a keyboard, use the arrow keys and hold **Shift** for smaller steps. Pinch, scroll or use **+ / −** to zoom. Tap the zoom value or press **0** to reset.
@@ -46,7 +50,9 @@ Open **Observe → Tonight’s sky → Top picks**. Check the viewing time: by d
 
 Stars, constellation lines and deep-sky objects use degrees in the **J2000** reference frame. Astronomy Engine transforms these directions for your site and time, accounting for Earth’s rotation and the slow shift and wobble of its axis (precession and nutation). The map doesn’t extrapolate individual stars’ motion through space, limiting accuracy across centuries.
 
-The map assumes a sea-level observer. **Altitude** is 0° on the geometric horizon and 90° overhead. **Azimuth** increases eastward from true north: east 90°, south 180°, west 270°.
+The map uses your site’s elevation in meters to calculate positions from your viewpoint. It doesn’t model how terrain or buildings block the horizon.
+
+An object’s **altitude** is an angle: 0° on the geometric horizon and 90° overhead. **Azimuth** increases eastward from true north: east 90°, south 180°, west 270°.
 
 **Worked example:** At latitude 40° north, suppose a star’s coordinates for the date are RA 6 h and declination +10°. When local sidereal time (the RA crossing your meridian) reaches 6 h, the star’s hour angle is 6 h − 6 h = 0. At this upper crossing it’s due south, azimuth **180°**, and its altitude is **90° − |40° − 10°| = 60°**.
 

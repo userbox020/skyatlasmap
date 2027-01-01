@@ -19,6 +19,10 @@ Puedes seguir usando el navegador o tocar **Instalar app** en la página de inic
 
 En el móvil, **≈** indica la ciudad más cercana del catálogo en un radio de 30 km de la ubicación detectada automáticamente. El mapa usa tu posición, no el centro de la ciudad.
 
+Si el móvil proporciona la altitud, el mapa la usa. Es una medida aproximada respecto al elipsoide WGS84 y puede diferir de la altitud sobre el nivel medio del mar. Sin ese dato, el mapa usa 0 m, aunque aparezca **≈**. Si eliges una ciudad, el mapa usa la altitud aproximada de GeoNames o una estimación del terreno (DEM), según los datos disponibles.
+
+Vuelve a tocar el nombre del lugar para introducir o corregir la altitud en metros. Puedes usar valores negativos o dejar el campo en blanco para indicar 0 m. Aplica los cambios al mapa.
+
 ## 2. Buscar un objeto y seguirlo
 
 Arrastra el mapa para explorarlo a mano y toca **Brújula** para reanudar el seguimiento. Con el teclado, usa las flechas y mantén pulsada la tecla **Mayús** para avanzar en pasos más pequeños. Para cambiar el zoom, junta o separa dos dedos, gira la rueda del ratón o usa **+ / −**. Toca el valor del zoom o pulsa **0** para restablecerlo.
@@ -46,7 +50,9 @@ La **ascensión recta (AR)** y la **declinación** son parecidas a la longitud y
 
 Las posiciones de las estrellas, las líneas de las constelaciones y los objetos de cielo profundo se expresan en grados en el sistema de referencia **J2000**. Astronomy Engine transforma esas direcciones para tu lugar y hora teniendo en cuenta la rotación terrestre y los lentos cambios de orientación y oscilaciones del eje de la Tierra (precesión y nutación). El mapa no extrapola el movimiento de cada estrella por el espacio, lo que limita la precisión al retroceder o avanzar varios siglos.
 
-El mapa supone que observas a nivel del mar. La **altura** es de 0° en el horizonte geométrico y de 90° justo sobre tu cabeza. El **acimut** aumenta hacia el este a partir del norte geográfico: este 90°, sur 180°, oeste 270°.
+El mapa usa la altitud del lugar en metros para calcular las posiciones desde tu punto de observación. No tiene en cuenta cómo el relieve y los edificios ocultan el horizonte.
+
+La **altura** de un astro es un ángulo: 0° en el horizonte geométrico y 90° justo sobre tu cabeza. El **acimut** aumenta hacia el este a partir del norte geográfico: este 90°, sur 180°, oeste 270°.
 
 **Ejemplo:** Imagina que estás a 40° de latitud norte y que las coordenadas de una estrella para esa fecha son AR 6 h y declinación +10°. Cuando la hora sidérea local (la AR que pasa por tu meridiano) llega a 6 h, el ángulo horario de la estrella es 6 h − 6 h = 0. En ese paso superior por el meridiano, la estrella está justo al sur, con un acimut de **180°** y una altura de **90° − |40° − 10°| = 60°**.
 

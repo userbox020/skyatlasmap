@@ -19,6 +19,10 @@ Du kannst im Browser bleiben oder auf der Startseite auf **App installieren** ti
 
 Auf dem Handy kennzeichnet **≈** die nächstgelegene Stadt im Verzeichnis, die höchstens 30 km von deinem automatisch ermittelten Standort entfernt ist. Die Karte verwendet deine gemessene Position, nicht das Stadtzentrum.
 
+Wenn dein Handy eine Höhe liefert, verwendet die Karte diesen Näherungswert. Er bezieht sich auf das WGS84-Ellipsoid und kann von der Höhe über dem mittleren Meeresspiegel abweichen. Ohne Messwert verwendet die Karte 0 m, auch wenn **≈** angezeigt wird. Wählst du selbst eine Stadt aus, nutzt die Karte je nach Datenlage die ungefähre Höhenangabe von GeoNames oder einen Schätzwert aus einem digitalen Höhenmodell (DEM).
+
+Tippe erneut auf den Ortsnamen, um die Standorthöhe in Metern einzugeben oder zu korrigieren. Negative Werte sind möglich. Ein leeres Feld steht für 0 m. Übernimm die Änderungen für die Karte.
+
 ## 2. Ein Objekt finden und verfolgen
 
 Ziehe die Karte, um den Himmel von Hand zu erkunden. Tippe auf **Kompass**, um die Nachführung fortzusetzen. Auf der Tastatur kannst du die Pfeiltasten verwenden. Halte für kleinere Schritte die **Umschalttaste** gedrückt. Zum Zoomen ziehst du zwei Finger auseinander oder zusammen, scrollst oder nutzt **+ / −**. Tippe auf den Zoomwert oder drücke **0**, um den Zoom zurückzusetzen.
@@ -46,7 +50,9 @@ Die angezeigten Winkel beziehen sich auf **das ausgewählte Ziel**. Hebe die Aus
 
 Für Sterne, die Verbindungslinien der Sternbilder und Deep-Sky-Objekte verwendet die Karte Gradangaben im Bezugssystem **J2000**. Astronomy Engine rechnet diese Richtungen für deinen Standort und die gewählte Uhrzeit um. Dabei berücksichtigt die Software die Erdrotation sowie die langsame Kreiselbewegung und das leichte Schwanken der Erdachse (Präzession und Nutation). Die Karte rechnet die Bewegung einzelner Sterne durch den Raum nicht fort. Über Jahrhunderte hinweg ist die Genauigkeit daher begrenzt.
 
-Die Karte geht von einem Beobachtungsort auf Meereshöhe aus. Die **Höhe** beträgt am geometrischen Horizont 0° und senkrecht über dir 90°. Der **Azimut** wird von geografisch Nord aus nach Osten gezählt: Osten 90°, Süden 180°, Westen 270°.
+Die Karte nutzt die Standorthöhe in Metern, um die Positionen von deinem Beobachtungsort aus zu berechnen. Sie berücksichtigt nicht, wo Gelände oder Gebäude den Horizont verdecken.
+
+Die **Höhe** eines Himmelsobjekts ist ein Winkel: 0° am geometrischen Horizont und 90° senkrecht über dir. Der **Azimut** wird von geografisch Nord aus nach Osten gezählt: Osten 90°, Süden 180°, Westen 270°.
 
 **Rechenbeispiel:** Du bist auf 40° nördlicher Breite. Ein Stern hat am gewählten Datum eine RA von 6 h und eine Deklination von +10°. Die örtliche Sternzeit entspricht der RA, die gerade deinen Meridian passiert. Erreicht sie 6 h, beträgt der Stundenwinkel des Sterns 6 h − 6 h = 0. Bei diesem oberen Meridiandurchgang steht der Stern genau im Süden. Sein Azimut beträgt **180°**, seine Höhe **90° − |40° − 10°| = 60°**.
 
